@@ -1,0 +1,40 @@
+body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  #title {
+    background-color: #ffe4ec;
+    padding: 60px 0;
+  }
+  
+  #title img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  #features svg {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 15px;
+  }
+  
+  #testimonial {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+  }
+  
+  #pricing {
+    padding: 60px 0;
+  }
+  
+  #footer {
+    background-color: #343a40;
+    color: white;
+    padding: 40px 0;
+  }
+  
+  .testimonial-img {
+    width: 100px;
+    margin: 15px;
+  }
+  
